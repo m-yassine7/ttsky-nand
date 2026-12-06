@@ -9,12 +9,22 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+The NAND gate performs the complement of the AND
+operation. The output is low only when both inputs
+are high.
 
 ## How to test
 
-Explain how to use your project
+Apply all four input combinations and verify the
+output against the following truth table.
+
+A  B  Y
+-  -  -
+0  0  1
+0  1  1
+1  0  1
+1  1  0
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+None
