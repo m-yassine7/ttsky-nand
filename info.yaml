@@ -1,6 +1,6 @@
 project:
   title: "NAND Gate"
-  author: "Your Name"
+  author: "Maryam Yassine (hl5493)"
   discord: ""
   description: "Two-input NAND gate"
   language: "Verilog"
