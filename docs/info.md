@@ -18,11 +18,12 @@ are high.
 Apply all four input combinations and verify the
 output against the following truth table.
 
-A  B  Y
-0  0  1
-0  1  1
-1  0  1
-1  1  0
+| A | B | Y |
+|---|---|---|
+| 0 | 0 | 1 |
+| 0 | 1 | 1 |
+| 1 | 0 | 1 |
+| 1 | 1 | 0 |
 
 ## External hardware
 
